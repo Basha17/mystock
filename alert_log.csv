@@ -629,3 +629,8 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,11:32:00,DEEPAKFERT,PATTERN,1497.8,1478.8,1526.3,5.1,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 3.9x normal; already extended; +0.6% last 30 min; +1.0% in 15 min on 13.8x volume; BASE BREAKOUT: broke above 1491.70 after a tight base 1480.10-1491.70
 2026-11-30,11:32:00,PIIND,EARLY,1651.2,1636.5,1673.25,4.9,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 2.6x normal; already extended; +1.1% last 30 min; +1.0% in 15 min on 10.7x volume
 2026-11-30,11:34:00,HUDCO,WATCH,161.35,159.95,163.4,5.0,above VWAP; +2.2% from open; opening-range breakout; short-term up; RSI 79 stretched; +1.3% last 30 min
+2026-11-30,11:36:01,ZFCVINDIA,CONFIRMED,2256.7,2236.8,2286.55,7.5,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 5.0x normal; +1.0% last 30 min
+2026-11-30,11:36:01,MANKIND,CONFIRMED,2722.6,2707.65,2745.05,5.6,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 2.0x normal
+2026-11-30,11:36:01,GLAND,CONFIRMED,3444.0,3418.95,3481.55,5.5,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 2.4x normal
+2026-11-30,11:36:01,BEL,CONFIRMED,418.25,415.4,422.55,5.1,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-11-30,11:36:01,SONACOMS,EARLY,911.7,905.15,921.55,4.2,above VWAP; +3.3% from open; opening-range breakout; short-term up; volume 2.6x normal; RSI 78 stretched; already extended; +0.9% last 30 min; +0.9% in 15 min on 5.4x volume
