@@ -616,3 +616,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,11:05:01,DEVYANI,CONFIRMED,128.85,127.8,130.35,5.4,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 1.5x normal
 2026-11-30,11:05:01,BHARATFORG,EARLY,1835.9,1821.9,1856.85,4.5,above VWAP; +2.9% from open; opening-range breakout; short-term up; volume 3.0x normal; RSI 82 stretched; already extended; +1.0% last 30 min; +0.9% in 15 min on 3.4x volume
 2026-11-30,11:10:00,GLAXO,CONFIRMED,2874.2,2845.15,2917.75,7.3,above VWAP; +2.5% from open; opening-range breakout; short-term up; volume 3.7x normal; +1.0% last 30 min
+2026-11-30,11:15:01,ESCORTS,CONFIRMED,2619.7,2602.1,2646.1,5.7,above VWAP; +1.2% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.5% last 30 min
