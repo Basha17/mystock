@@ -608,3 +608,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,10:52:01,AFFLE,CONFIRMED,1690.0,1671.5,1717.75,7.3,above VWAP; +2.2% from open; opening-range breakout; short-term up; volume 7.5x normal; +0.8% last 30 min
 2026-11-30,10:52:01,BDL,CONFIRMED,1111.9,1101.2,1127.95,5.5,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 2.0x normal
 2026-11-30,10:52:01,ABCAPITAL,CONFIRMED,416.6,414.1,420.3,5.0,above VWAP; opening-range breakout; short-term up; volume 2.6x normal
+2026-11-30,10:59:00,TATAELXSI,CONFIRMED,3919.0,3889.3,3963.55,5.1,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.7x normal
+2026-11-30,10:59:00,BDL,EARLY,1121.0,1109.3,1138.5,4.7,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 2.3x normal; already extended; +1.0% last 30 min; +1.1% in 15 min on 4.5x volume
