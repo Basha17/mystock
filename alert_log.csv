@@ -573,3 +573,7 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-27,14:27:38,CHOICEIN,WATCH,773.0,770.0,777.55,6.0,above VWAP; +1.1% from open; fresh EMA bullish cross; volume 3.7x normal
 2026-11-27,14:34:39,BALKRISIND,CONFIRMED,2366.6,2352.3,2388.0,6.8,above VWAP; +1.6% from open; opening-range breakout; fresh EMA bullish cross; volume 1.8x normal; +0.4% last 30 min
 2026-11-27,14:36:39,IFCI,CONFIRMED,58.85,58.35,59.6,7.0,above VWAP; +2.5% from open; opening-range breakout; short-term up; volume 1.6x normal; +1.7% last 30 min
+2026-11-30,09:50:00,ANTHEM,CONFIRMED,1010.65,1001.8,1023.9,7.4,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 8.0x normal; RSI 77 stretched; +1.4% last 30 min
+2026-11-30,09:50:00,PETRONET,CONFIRMED,329.45,327.0,333.15,7.2,above VWAP; +1.2% from open; opening-range breakout; short-term up; volume 4.6x normal; +0.7% last 30 min
+2026-11-30,09:50:00,M&MFIN,WATCH,287.5,285.35,290.7,5.0,above VWAP; +2.2% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-11-30,09:50:00,UNIONBANK,EARLY,216.8,215.2,219.25,3.1,above VWAP; +2.4% from open; opening-range breakout; short-term up; RSI 81 stretched; already extended; +1.6% last 30 min; +0.8% in 15 min on 1.7x volume
