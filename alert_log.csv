@@ -622,3 +622,9 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,11:30:00,SANSERA,CONFIRMED,4896.0,4849.75,4965.35,6.1,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 2.8x normal
 2026-11-30,11:30:00,CYIENT,CONFIRMED,1191.8,1183.6,1204.1,5.6,above VWAP; +2.2% from open; opening-range breakout; short-term up; volume 2.0x normal
 2026-11-30,11:30:00,LTM,WATCH,4354.8,4330.0,4392.0,5.0,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.0% last 30 min
+2026-11-30,11:32:00,CDSL,CONFIRMED,1505.7,1490.5,1528.55,7.1,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.9x normal; RSI 76 stretched; +1.6% last 30 min
+2026-11-30,11:32:00,SONACOMS,CONFIRMED,908.65,902.5,917.9,6.4,above VWAP; +2.9% from open; opening-range breakout; short-term up; volume 2.4x normal; +0.7% last 30 min
+2026-11-30,11:32:00,TECHM,WATCH,918.6,912.1,928.4,5.1,above VWAP; +1.1% from open; opening-range breakout; short-term up; +1.1% last 30 min
+2026-11-30,11:32:00,BAJAJHLDNG,WATCH,12082.0,11997.4,12208.9,5.1,above VWAP; +2.2% from open; short-term up; volume 2.8x normal; +0.7% last 30 min
+2026-11-30,11:32:00,DEEPAKFERT,PATTERN,1497.8,1478.8,1526.3,5.1,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 3.9x normal; already extended; +0.6% last 30 min; +1.0% in 15 min on 13.8x volume; BASE BREAKOUT: broke above 1491.70 after a tight base 1480.10-1491.70
+2026-11-30,11:32:00,PIIND,EARLY,1651.2,1636.5,1673.25,4.9,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 2.6x normal; already extended; +1.1% last 30 min; +1.0% in 15 min on 10.7x volume
