@@ -662,3 +662,7 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,13:27:00,ADANIENT,PATTERN,2708.0,2690.2,2734.7,2.7,above VWAP; +2.0% from open; opening-range breakout; short-term up; already extended; +0.5% last 30 min; BASE BREAKOUT: broke above 2706.90 after a tight base 2691.50-2706.90
 2026-11-30,13:27:00,SUPREMEIND,EARLY,3312.4,3287.2,3350.2,4.1,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 1.8x normal; RSI 84 stretched; already extended; +1.2% last 30 min; +1.0% in 15 min on 1.6x volume
 2026-11-30,13:27:00,HDFCLIFE,EARLY,605.8,603.0,610.0,2.3,above VWAP; +2.2% from open; opening-range breakout; short-term up; RSI 82 stretched; already extended; +0.8% last 30 min; +0.7% in 15 min on 1.7x volume
+2026-11-30,13:34:01,COROMANDEL,WATCH,1999.0,1987.7,2015.95,6.2,above VWAP; +1.6% from open; opening-range breakout; fresh EMA bullish cross; +1.0% last 30 min
+2026-11-30,13:34:01,SCHAEFFLER,CONFIRMED,3683.8,3657.6,3723.1,6.1,above VWAP; opening-range breakout; short-term up; volume 4.2x normal; +0.6% last 30 min
+2026-11-30,13:34:01,CARBORUNIV,WATCH,1023.6,1016.5,1034.3,5.1,above VWAP; +1.7% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-11-30,13:34:01,ZENTEC,WATCH,1828.0,1813.45,1849.85,5.0,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.0% last 30 min
