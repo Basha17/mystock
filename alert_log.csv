@@ -638,3 +638,8 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,12:13:00,GRSE,PATTERN,2217.7,2196.6,2249.35,3.8,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 1.7x normal; already extended; +0.4% last 30 min; DOUBLE BOTTOM: broke above the middle peak 2214.90 after two lows near 2198.00
 2026-11-30,12:20:00,WHIRLPOOL,CONFIRMED,807.4,802.1,815.35,5.2,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 1.6x normal
 2026-11-30,12:20:00,GRSE,EARLY,2223.5,2205.4,2250.65,4.4,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 1.9x normal; already extended; +0.9% last 30 min; +0.6% in 15 min on 10.5x volume
+2026-11-30,12:32:00,OBEROIRLTY,CONFIRMED,1945.9,1934.2,1963.45,5.8,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 1.6x normal; +0.5% last 30 min
+2026-11-30,12:32:00,ABB,CONFIRMED,7204.0,7163.45,7264.8,5.5,above VWAP; +1.2% from open; opening-range breakout; short-term up; volume 2.1x normal; RSI 79 stretched; +0.5% last 30 min
+2026-11-30,12:32:00,SUPREMEIND,CONFIRMED,3244.4,3233.4,3260.9,5.5,above VWAP; +1.3% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-11-30,12:32:00,AXISBANK,WATCH,1410.7,1403.5,1421.5,5.0,above VWAP; +1.4% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-11-30,12:32:00,ZFCVINDIA,PATTERN,2261.0,2232.15,2304.25,5.8,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 3.0x normal; fading from its 30-min high; DOUBLE BOTTOM: broke above the middle peak 2256.80 after two lows near 2219.00
