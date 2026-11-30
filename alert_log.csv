@@ -602,3 +602,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-11-30,10:34:01,ICICIAMC,CONFIRMED,3005.8,2986.3,3035.05,5.1,above VWAP; opening-range breakout; short-term up; volume 2.7x normal
 2026-11-30,10:34:01,OIL,WATCH,439.45,436.85,443.3,5.0,above VWAP; +1.7% from open; opening-range breakout; short-term up; RSI 79 stretched; +1.3% last 30 min
 2026-11-30,10:34:01,MRF,EARLY,132720.0,131592.05,134411.95,5.2,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 7.6x normal; RSI 80 stretched; already extended; +1.2% last 30 min; +0.6% in 15 min on 10.0x volume
+2026-11-30,10:36:01,ETERNAL,WATCH,370.25,367.65,374.15,5.2,above VWAP; +1.6% from open; opening-range breakout; short-term up; +1.2% last 30 min
