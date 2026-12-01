@@ -758,3 +758,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,14:15:00,SCHNEIDER,EARLY,1114.8,1106.85,1126.75,3.4,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 1.7x normal; RSI 77 stretched; already extended; +0.5% last 30 min; +0.8% in 15 min on 2.1x volume
 2026-12-01,14:17:01,PINELABS,PATTERN,172.65,171.4,174.5,3.5,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 1.7x normal; RSI 77 stretched; already extended; +0.7% last 30 min; ASC TRIANGLE: broke above flat resistance 171.99 on higher lows 171.45 to 171.47
 2026-12-01,14:24:00,NAVINFLUOR,WATCH,10635.0,10590.4,10701.9,5.3,above VWAP; +2.6% from open; opening-range breakout; fresh EMA bullish cross; +0.3% last 30 min
+2026-12-01,14:31:00,BHARATCOAL,CONFIRMED,31.6,31.35,31.95,5.6,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.3% last 30 min
