@@ -707,3 +707,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,10:41:01,INDHOTEL,CONFIRMED,916.0,910.15,924.75,5.3,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 1.8x normal
 2026-12-01,10:46:00,SANSERA,CONFIRMED,4971.5,4924.45,5042.1,5.8,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 2.0x normal; +0.3% last 30 min
 2026-12-01,10:51:00,MGL,CONFIRMED,1091.9,1082.4,1106.15,6.7,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 2.7x normal; +0.8% last 30 min
+2026-12-01,10:56:00,NAM-INDIA,CONFIRMED,1001.75,993.9,1013.55,5.2,above VWAP; opening-range breakout; fresh EMA bullish cross; volume 1.5x normal
