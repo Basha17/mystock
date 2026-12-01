@@ -674,3 +674,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,09:47:00,ONESOURCE,CONFIRMED,1586.4,1564.7,1618.95,7.6,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 10.0x normal; +1.1% last 30 min
 2026-12-01,09:47:00,INDIAMART,CONFIRMED,1565.0,1549.7,1587.95,7.0,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 2.8x normal; RSI 75 stretched; +1.6% last 30 min
 2026-12-01,09:47:00,GLENMARK,CONFIRMED,2859.8,2834.05,2898.45,6.6,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.8x normal; +1.2% last 30 min
+2026-12-01,09:54:00,SWIGGY,WATCH,182.15,180.35,184.9,6.1,above VWAP; +2.4% from open; opening-range breakout; fresh EMA bullish cross; +0.9% last 30 min
+2026-12-01,09:54:00,CROMPTON,EARLY,216.05,213.75,219.5,5.5,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 2.8x normal; already extended; +1.6% last 30 min; +0.8% in 15 min on 7.1x volume
