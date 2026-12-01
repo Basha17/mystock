@@ -747,3 +747,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,13:33:01,ADANIENSOL,EARLY,1337.5,1325.45,1355.55,5.0,above VWAP; +1.2% from open; opening-range breakout; short-term up; volume 3.2x normal; RSI 77 stretched; already extended; +1.4% last 30 min; +1.1% in 15 min on 3.9x volume
 2026-12-01,13:35:00,SCHNEIDER,CONFIRMED,1108.4,1100.1,1120.85,6.9,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.8x normal; +1.5% last 30 min
 2026-12-01,13:37:00,TATAINVEST,WATCH,652.0,645.65,661.5,7.4,above VWAP; +2.7% from open; fresh EMA bullish cross; volume 41.8x normal; +1.4% last 30 min
+2026-12-01,13:39:00,TATAINVEST,PATTERN,654.7,643.95,670.85,5.8,above VWAP; +3.1% from open; fresh EMA bullish cross; volume 42.6x normal; already extended; +1.8% last 30 min; +1.4% in 15 min on 106.8x volume; DOUBLE BOTTOM: broke above the middle peak 649.95 after two lows near 643.00
+2026-12-01,13:39:00,PAGEIND,PATTERN,31795.0,31638.0,32030.5,2.5,above VWAP; +2.8% from open; opening-range breakout; short-term up; already extended; BASE BREAKOUT: broke above 31725.00 after a tight base 31650.00-31725.00
