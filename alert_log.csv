@@ -741,3 +741,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,12:34:00,PTCIL,WATCH,25815.0,25639.85,26077.75,5.1,above VWAP; +1.3% from open; opening-range breakout; short-term up; +1.1% last 30 min
 2026-12-01,12:34:00,LICHSGFIN,PATTERN,616.15,609.35,626.35,2.6,above VWAP; +3.1% from open; opening-range breakout; short-term up; RSI 76 stretched; already extended; +1.0% last 30 min; BASE BREAKOUT: broke above 613.30 after a tight base 609.45-613.30
 2026-12-01,12:36:00,GRANULES,CONFIRMED,825.55,820.55,833.05,5.4,above VWAP; +1.3% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-12-01,13:06:00,KOTAKBANK,PATTERN,522.3,519.3,526.8,3.7,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 1.5x normal; already extended; +0.4% last 30 min; BASE BREAKOUT: broke above 521.80 after a tight base 519.50-521.80
