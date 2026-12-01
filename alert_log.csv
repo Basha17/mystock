@@ -730,3 +730,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,12:04:00,AVANTIFEED,CONFIRMED,712.05,705.45,722.0,7.0,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 4.9x normal; +0.5% last 30 min
 2026-12-01,12:04:00,DEEPAKFERT,PATTERN,1524.8,1502.65,1558.05,5.8,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 2.1x normal; fading from its 30-min high; DOUBLE BOTTOM: broke above the middle peak 1523.00 after two lows near 1498.10
 2026-12-01,12:11:00,DEEPAKFERT,CONFIRMED,1523.9,1511.15,1543.05,5.2,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 1.9x normal
+2026-12-01,12:23:00,POWERINDIA,EARLY,33130.0,32893.25,33485.1,4.4,above VWAP; +3.8% from open; opening-range breakout; short-term up; volume 1.5x normal; RSI 86 stretched; already extended; +1.6% last 30 min; +1.0% in 15 min on 6.1x volume
