@@ -736,3 +736,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,12:30:00,LUPIN,CONFIRMED,2156.3,2146.6,2170.8,5.8,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.5% last 30 min
 2026-12-01,12:30:00,TATACONSUM,WATCH,1133.3,1127.1,1142.6,5.4,above VWAP; +1.5% from open; opening-range breakout; fresh EMA bullish cross; +0.4% last 30 min
 2026-12-01,12:30:00,PNBHOUSING,WATCH,1186.4,1178.1,1198.85,5.0,above VWAP; +1.3% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-12-01,12:32:01,SCHAEFFLER,WATCH,3769.4,3740.4,3812.9,5.2,above VWAP; +2.6% from open; opening-range breakout; short-term up; +1.2% last 30 min
