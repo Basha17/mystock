@@ -754,3 +754,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,14:03:01,FRACTAL,CONFIRMED,820.9,814.75,830.1,5.2,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 1.7x normal
 2026-12-01,14:05:00,BSOFT,PATTERN,301.85,299.1,306.0,2.8,above VWAP; +2.1% from open; opening-range breakout; short-term up; already extended; +0.7% last 30 min; +0.9% in 15 min on 2.7x volume; DOUBLE BOTTOM: broke above the middle peak 299.90 after two lows near 297.80
 2026-12-01,14:05:00,RUBICON,PATTERN,1944.1,1931.55,1962.9,2.5,above VWAP; +2.5% from open; opening-range breakout; short-term up; already extended; +0.5% last 30 min; BASE BREAKOUT: broke above 1941.00 after a tight base 1932.50-1941.00
+2026-12-01,14:15:00,BSOFT,EARLY,302.2,300.45,304.8,3.0,above VWAP; +2.2% from open; opening-range breakout; short-term up; already extended; +0.9% last 30 min; +1.0% in 15 min on 5.2x volume
+2026-12-01,14:15:00,SCHNEIDER,EARLY,1114.8,1106.85,1126.75,3.4,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 1.7x normal; RSI 77 stretched; already extended; +0.5% last 30 min; +0.8% in 15 min on 2.1x volume
