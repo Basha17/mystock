@@ -682,3 +682,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,09:58:01,MARICO,CONFIRMED,939.0,932.55,948.65,7.2,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 3.5x normal; +0.9% last 30 min
 2026-12-01,09:58:01,EMCURE,CONFIRMED,2390.0,2365.05,2427.4,6.8,above VWAP; +2.8% from open; opening-range breakout; short-term up; volume 2.4x normal; RSI 77 stretched; +1.6% last 30 min
 2026-12-01,09:58:01,PINELABS,WATCH,170.55,168.6,173.55,5.0,above VWAP; +1.8% from open; short-term up; volume 4.2x normal
+2026-12-01,10:00:00,EMCURE,CONFIRMED,2392.4,2366.85,2430.7,7.0,above VWAP; +2.9% from open; opening-range breakout; short-term up; volume 2.7x normal; RSI 78 stretched; +1.7% last 30 min
+2026-12-01,10:00:00,DATAPATTNS,WATCH,4463.7,4401.55,4556.9,5.0,above VWAP; +2.6% from open; short-term up; volume 3.0x normal; +0.5% last 30 min
+2026-12-01,10:00:00,IGL,EARLY,152.05,150.2,154.85,4.3,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 2.2x normal; already extended; +0.7% last 30 min; +0.6% in 15 min on 1.6x volume
