@@ -759,3 +759,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-01,14:17:01,PINELABS,PATTERN,172.65,171.4,174.5,3.5,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 1.7x normal; RSI 77 stretched; already extended; +0.7% last 30 min; ASC TRIANGLE: broke above flat resistance 171.99 on higher lows 171.45 to 171.47
 2026-12-01,14:24:00,NAVINFLUOR,WATCH,10635.0,10590.4,10701.9,5.3,above VWAP; +2.6% from open; opening-range breakout; fresh EMA bullish cross; +0.3% last 30 min
 2026-12-01,14:31:00,BHARATCOAL,CONFIRMED,31.6,31.35,31.95,5.6,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.3% last 30 min
+2026-12-01,14:43:00,IOC,CONFIRMED,145.9,145.2,146.9,5.3,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 1.5x normal
+2026-12-01,14:43:00,GAIL,PATTERN,192.05,191.1,193.5,2.3,above VWAP; +1.8% from open; opening-range breakout; short-term up; already extended; BASE BREAKOUT: broke above 191.79 after a tight base 191.15-191.79
