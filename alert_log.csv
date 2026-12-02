@@ -818,3 +818,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,12:40:00,SRF,PATTERN,2574.7,2563.5,2591.5,2.8,above VWAP; fresh EMA bullish cross; +0.3% last 30 min; BASE BREAKOUT: broke above 2570.90 after a tight base 2564.30-2570.90
 2026-12-02,12:42:00,KALYANKJIL,PATTERN,702.0,695.9,711.15,2.0,above VWAP; short-term up; +0.4% last 30 min; BASE BREAKOUT: broke above 701.20 after a tight base 696.25-701.20
 2026-12-02,12:49:01,TRENT,PATTERN,3384.8,3348.0,3440.0,4.1,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 2.1x normal; RSI 76 stretched; already extended; +1.0% last 30 min; +0.7% in 15 min on 3.4x volume; BASE BREAKOUT: broke above 3373.90 after a tight base 3349.00-3373.90
+2026-12-02,13:01:00,TRENT,EARLY,3415.0,3388.5,3454.75,5.0,above VWAP; +2.9% from open; opening-range breakout; short-term up; volume 2.7x normal; RSI 84 stretched; already extended; +1.6% last 30 min; +0.8% in 15 min on 11.3x volume
