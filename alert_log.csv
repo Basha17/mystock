@@ -793,3 +793,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,10:39:00,KARURVYSYA,WATCH,356.7,353.35,361.75,5.2,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.1% last 30 min
 2026-12-02,10:39:00,INDIACEM,EARLY,315.75,313.1,319.75,3.6,above VWAP; opening-range breakout; short-term down; +1.6% last 30 min; +1.8% in 15 min on 2.0x volume
 2026-12-02,10:39:00,AETHER,EARLY,1904.9,1872.45,1953.55,5.6,above VWAP; +3.7% from open; opening-range breakout; short-term up; volume 4.0x normal; already extended; +1.1% last 30 min; +1.1% in 15 min on 7.6x volume
+2026-12-02,10:44:00,CONCORDBIO,CONFIRMED,568.5,562.1,578.05,7.2,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.7x normal; +1.9% last 30 min
+2026-12-02,10:44:00,INDIACEM,WATCH,315.85,313.2,319.8,5.7,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.7% last 30 min
+2026-12-02,10:44:00,DEEPAKFERT,PATTERN,1532.5,1518.15,1554.0,4.7,above VWAP; +1.7% from open; opening-range breakout; short-term up; +0.7% last 30 min; fading from its 30-min high; BASE BREAKOUT: broke above 1529.00 after a tight base 1519.10-1529.00
