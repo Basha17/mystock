@@ -802,3 +802,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,11:33:00,NTPC,PATTERN,326.85,324.6,330.25,3.1,above VWAP; fresh EMA bullish cross; +0.5% last 30 min; BASE BREAKOUT: broke above 326.45 after a tight base 324.75-326.45
 2026-12-02,11:35:00,SHRIRAMFIN,WATCH,922.2,916.15,931.3,5.2,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.2% last 30 min
 2026-12-02,11:37:00,SHRIPISTON,PATTERN,4324.8,4285.2,4384.2,2.7,above VWAP; fresh EMA bullish cross; DOUBLE BOTTOM: broke above the middle peak 4318.70 after two lows near 4275.40
+2026-12-02,11:39:01,BAJAJ-AUTO,PATTERN,10291.0,10184.2,10451.2,2.9,above VWAP; fresh EMA bullish cross; +0.4% last 30 min; DOUBLE BOTTOM: broke above the middle peak 10286.00 after two lows near 10190.00
