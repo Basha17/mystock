@@ -816,3 +816,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,12:40:00,GRAPHITE,CONFIRMED,831.15,823.65,842.4,6.4,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 2.0x normal; RSI 77 stretched; +1.4% last 30 min
 2026-12-02,12:40:00,ATUL,CONFIRMED,5040.0,5009.85,5085.25,5.6,above VWAP; opening-range breakout; short-term up; volume 3.1x normal; +0.5% last 30 min
 2026-12-02,12:40:00,SRF,PATTERN,2574.7,2563.5,2591.5,2.8,above VWAP; fresh EMA bullish cross; +0.3% last 30 min; BASE BREAKOUT: broke above 2570.90 after a tight base 2564.30-2570.90
+2026-12-02,12:42:00,KALYANKJIL,PATTERN,702.0,695.9,711.15,2.0,above VWAP; short-term up; +0.4% last 30 min; BASE BREAKOUT: broke above 701.20 after a tight base 696.25-701.20
