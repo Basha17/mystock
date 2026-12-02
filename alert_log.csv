@@ -822,3 +822,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,13:23:01,CRAFTSMAN,CONFIRMED,12384.0,12292.75,12520.85,7.3,above VWAP; +1.8% from open; opening-range breakout; fresh EMA bullish cross; volume 1.7x normal; +0.9% last 30 min
 2026-12-02,13:40:01,STARHEALTH,PATTERN,582.0,577.9,588.15,2.1,above VWAP; +1.4% from open; opening-range breakout; short-term up; RSI 77 stretched; already extended; +0.6% last 30 min; BASE BREAKOUT: broke above 579.45 after a tight base 577.40-579.45
 2026-12-02,13:47:01,STARHEALTH,EARLY,583.3,580.75,587.1,2.4,above VWAP; +1.7% from open; opening-range breakout; short-term up; RSI 81 stretched; already extended; +0.9% last 30 min; +0.8% in 15 min on 2.0x volume
+2026-12-02,13:54:00,RBLBANK,PATTERN,395.15,392.05,399.8,1.6,above VWAP; opening-range breakout; short-term up; already extended; +0.6% last 30 min; BASE BREAKOUT: broke above 393.60 after a tight base 392.00-393.60
