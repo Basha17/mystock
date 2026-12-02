@@ -772,3 +772,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,10:03:00,ADANIPORTS,WATCH,1898.2,1885.25,1917.65,5.0,above VWAP; +1.1% from open; opening-range breakout; short-term up; +1.0% last 30 min
 2026-12-02,10:13:00,DOMS,WATCH,2307.6,2290.85,2332.75,6.0,above VWAP; +1.4% from open; opening-range breakout; fresh EMA bullish cross; +1.0% last 30 min
 2026-12-02,10:13:00,FRACTAL,WATCH,826.0,819.0,836.5,5.5,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.2% last 30 min
+2026-12-02,10:15:01,PGEL,CONFIRMED,588.9,583.0,597.7,6.4,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 2.1x normal; RSI 79 stretched; +1.4% last 30 min
+2026-12-02,10:15:01,EMMVEE,WATCH,274.4,272.45,277.3,5.9,above VWAP; +1.0% from open; opening-range breakout; fresh EMA bullish cross; +0.9% last 30 min
+2026-12-02,10:15:01,LLOYDSME,WATCH,1518.6,1503.65,1541.05,5.5,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.5% last 30 min
