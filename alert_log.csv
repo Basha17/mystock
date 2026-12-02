@@ -770,3 +770,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,10:01:00,HONASA,EARLY,541.0,535.7,548.95,3.8,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 2.3x normal; RSI 80 stretched; already extended; +0.7% last 30 min; +0.6% in 15 min on 2.0x volume
 2026-12-02,10:03:00,TVSMOTOR,CONFIRMED,4431.8,4383.65,4504.05,6.5,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 2.4x normal; +0.8% last 30 min
 2026-12-02,10:03:00,ADANIPORTS,WATCH,1898.2,1885.25,1917.65,5.0,above VWAP; +1.1% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-12-02,10:13:00,DOMS,WATCH,2307.6,2290.85,2332.75,6.0,above VWAP; +1.4% from open; opening-range breakout; fresh EMA bullish cross; +1.0% last 30 min
+2026-12-02,10:13:00,FRACTAL,WATCH,826.0,819.0,836.5,5.5,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.2% last 30 min
