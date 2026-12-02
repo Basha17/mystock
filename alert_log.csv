@@ -790,3 +790,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-02,10:34:01,ANANTRAJ,PATTERN,457.0,451.7,464.95,3.4,above VWAP; fresh EMA bullish cross; +0.7% last 30 min; BASE BREAKOUT: broke above 455.75 after a tight base 452.00-455.75
 2026-12-02,10:34:01,INDIACEM,PATTERN,315.1,310.75,321.65,3.2,above VWAP; opening-range breakout; short-term down; +1.2% last 30 min; BASE BREAKOUT: broke above 312.65 after a tight base 310.25-312.65
 2026-12-02,10:34:01,URBANCO,EARLY,188.35,185.25,193.05,4.1,above VWAP; +3.4% from open; opening-range breakout; short-term up; already extended; +2.1% last 30 min; +2.9% in 15 min on 2.0x volume
+2026-12-02,10:39:00,KARURVYSYA,WATCH,356.7,353.35,361.75,5.2,above VWAP; opening-range breakout; fresh EMA bullish cross; +1.1% last 30 min
+2026-12-02,10:39:00,INDIACEM,EARLY,315.75,313.1,319.75,3.6,above VWAP; opening-range breakout; short-term down; +1.6% last 30 min; +1.8% in 15 min on 2.0x volume
+2026-12-02,10:39:00,AETHER,EARLY,1904.9,1872.45,1953.55,5.6,above VWAP; +3.7% from open; opening-range breakout; short-term up; volume 4.0x normal; already extended; +1.1% last 30 min; +1.1% in 15 min on 7.6x volume
