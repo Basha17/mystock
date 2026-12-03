@@ -915,3 +915,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,14:30:50,GPIL,EARLY,213.0,211.5,215.25,3.3,above VWAP; +2.9% from open; opening-range breakout; short-term up; already extended; +1.1% last 30 min; +0.8% in 15 min on 2.9x volume
 2026-12-03,14:42:49,PIRAMALFIN,CONFIRMED,1880.1,1867.9,1898.35,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 2.0x normal
 2026-12-03,14:42:49,PFOCUS,EARLY,240.45,237.95,244.2,3.2,above VWAP; +3.2% from open; opening-range breakout; fresh EMA bullish cross; already extended; +0.8% in 15 min on 4.7x volume
+2026-12-03,14:44:49,NH,PATTERN,2049.2,2038.25,2065.6,4.3,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 3.1x normal; already extended; BASE BREAKOUT: broke above 2048.50 after a tight base 2039.20-2048.50
