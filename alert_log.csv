@@ -888,3 +888,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,11:53:47,CGPOWER,CONFIRMED,832.75,827.4,840.8,5.2,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.5x normal
 2026-12-03,11:53:47,KIRLOSENG,PATTERN,1853.4,1835.4,1880.4,2.9,above VWAP; +3.0% from open; opening-range breakout; short-term up; already extended; +0.7% last 30 min; BASE BREAKOUT: broke above 1845.70 after a tight base 1836.60-1845.70
 2026-12-03,11:55:47,ATHERENERG,PATTERN,1976.1,1957.35,2004.2,2.4,above VWAP; +1.8% from open; short-term up; DOUBLE BOTTOM: broke above the middle peak 1974.40 after two lows near 1958.30
+2026-12-03,12:12:48,CYIENT,EARLY,1324.6,1304.25,1355.15,3.7,above VWAP; +3.3% from open; short-term up; volume 20.0x normal; already extended; +0.7% last 30 min; +1.0% in 15 min on 33.0x volume
