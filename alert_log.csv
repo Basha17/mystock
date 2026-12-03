@@ -911,3 +911,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,14:09:50,RAINBOW,EARLY,1329.3,1321.0,1341.75,4.3,above VWAP; +4.0% from open; opening-range breakout; short-term up; volume 2.5x normal; RSI 77 stretched; already extended; +1.1% last 30 min; +0.7% in 15 min on 3.6x volume
 2026-12-03,14:21:49,APOLLOHOSP,PATTERN,9281.5,9243.25,9338.9,2.3,above VWAP; +2.0% from open; opening-range breakout; short-term up; already extended; ASC TRIANGLE: broke above flat resistance 9275.00 on higher lows 9178.00 to 9246.00
 2026-12-03,14:28:49,GPIL,WATCH,212.5,211.0,214.75,5.2,above VWAP; +2.7% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-12-03,14:30:50,CYIENT,PATTERN,1330.9,1310.1,1362.1,3.8,above VWAP; +3.8% from open; short-term up; volume 16.8x normal; already extended; +0.8% last 30 min; +0.6% in 15 min on 10.7x volume; DOUBLE BOTTOM: broke above the middle peak 1328.90 after two lows near 1310.30
+2026-12-03,14:30:50,GPIL,EARLY,213.0,211.5,215.25,3.3,above VWAP; +2.9% from open; opening-range breakout; short-term up; already extended; +1.1% last 30 min; +0.8% in 15 min on 2.9x volume
