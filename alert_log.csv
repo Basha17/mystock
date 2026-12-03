@@ -890,3 +890,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,11:55:47,ATHERENERG,PATTERN,1976.1,1957.35,2004.2,2.4,above VWAP; +1.8% from open; short-term up; DOUBLE BOTTOM: broke above the middle peak 1974.40 after two lows near 1958.30
 2026-12-03,12:12:48,CYIENT,EARLY,1324.6,1304.25,1355.15,3.7,above VWAP; +3.3% from open; short-term up; volume 20.0x normal; already extended; +0.7% last 30 min; +1.0% in 15 min on 33.0x volume
 2026-12-03,12:34:48,IKS,PATTERN,1631.9,1613.9,1658.9,3.7,above VWAP; fresh EMA bullish cross; +1.2% last 30 min; BASE BREAKOUT: broke above 1620.30 after a tight base 1611.80-1620.30
+2026-12-03,12:36:47,TATACOMM,CONFIRMED,1769.0,1757.4,1786.35,6.4,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 2.8x normal; +0.5% last 30 min
+2026-12-03,12:36:47,ASTERDM,CONFIRMED,758.85,753.65,766.65,6.0,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.8% last 30 min
