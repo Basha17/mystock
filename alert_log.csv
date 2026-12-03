@@ -840,3 +840,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,09:58:47,AMBER,CONFIRMED,6904.0,6832.9,7010.6,7.1,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 4.9x normal; +0.6% last 30 min
 2026-12-03,09:58:47,KIMS,CONFIRMED,789.35,783.65,797.85,5.4,above VWAP; +1.7% from open; opening-range breakout; short-term up; volume 2.0x normal; RSI 78 stretched; +0.4% last 30 min
 2026-12-03,10:00:47,APARINDS,CONFIRMED,15507.0,15281.55,15845.15,5.7,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 1.9x normal
+2026-12-03,10:07:47,NAM-INDIA,CONFIRMED,966.2,957.85,978.7,5.2,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-12-03,10:07:47,KIMS,EARLY,795.0,788.65,804.55,3.9,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.1x normal; RSI 84 stretched; already extended; +0.9% last 30 min; +0.9% in 15 min on 2.5x volume
