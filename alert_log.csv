@@ -905,3 +905,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,13:34:50,GLAND,PATTERN,3501.0,3476.1,3538.35,3.4,above VWAP; opening-range breakout; short-term up; +0.4% last 30 min; fading from its 30-min high; BASE BREAKOUT: broke above 3498.00 after a tight base 3477.90-3498.00
 2026-12-03,13:41:50,PFOCUS,PATTERN,240.15,237.55,244.1,2.3,above VWAP; +3.0% from open; opening-range breakout; short-term up; already extended; DOUBLE BOTTOM: broke above the middle peak 240.00 after two lows near 237.70
 2026-12-03,13:48:50,SONACOMS,EARLY,966.5,960.75,975.15,2.4,above VWAP; +2.8% from open; opening-range breakout; short-term up; already extended; +0.4% last 30 min; +0.6% in 15 min on 1.9x volume
+2026-12-03,14:00:49,JSWINFRA,EARLY,354.65,352.55,357.75,2.4,above VWAP; +2.6% from open; opening-range breakout; short-term up; RSI 77 stretched; already extended; +0.9% last 30 min; +1.0% in 15 min on 2.5x volume
