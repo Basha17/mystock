@@ -903,3 +903,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,13:34:50,KAJARIACER,CONFIRMED,1252.1,1244.05,1264.15,6.1,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 1.9x normal; +0.7% last 30 min
 2026-12-03,13:34:50,GLAXO,WATCH,2946.0,2929.4,2970.9,5.0,above VWAP; +2.1% from open; opening-range breakout; short-term up; +1.0% last 30 min
 2026-12-03,13:34:50,GLAND,PATTERN,3501.0,3476.1,3538.35,3.4,above VWAP; opening-range breakout; short-term up; +0.4% last 30 min; fading from its 30-min high; BASE BREAKOUT: broke above 3498.00 after a tight base 3477.90-3498.00
+2026-12-03,13:41:50,PFOCUS,PATTERN,240.15,237.55,244.1,2.3,above VWAP; +3.0% from open; opening-range breakout; short-term up; already extended; DOUBLE BOTTOM: broke above the middle peak 240.00 after two lows near 237.70
