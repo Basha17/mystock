@@ -860,3 +860,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,10:20:48,PTCIL,EARLY,26990.0,26802.95,27270.55,2.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; RSI 80 stretched; already extended; +0.8% last 30 min; +0.9% in 15 min on 1.5x volume
 2026-12-03,10:20:48,UNOMINDA,EARLY,1434.9,1418.75,1459.15,5.2,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 13.0x normal; RSI 77 stretched; already extended; +1.2% last 30 min; +0.8% in 15 min on 8.4x volume
 2026-12-03,10:20:48,AARTIIND,EARLY,459.0,454.65,465.55,5.3,above VWAP; +3.3% from open; opening-range breakout; short-term up; volume 3.7x normal; already extended; +1.0% last 30 min; +0.8% in 15 min on 2.8x volume
+2026-12-03,10:25:47,RAINBOW,CONFIRMED,1297.8,1287.35,1313.45,6.0,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 2.8x normal
