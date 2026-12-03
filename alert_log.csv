@@ -899,3 +899,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,13:06:49,APOLLOHOSP,WATCH,9227.0,9186.85,9287.25,5.5,above VWAP; +1.4% from open; opening-range breakout; fresh EMA bullish cross; +0.5% last 30 min
 2026-12-03,13:13:49,AARTIIND,PATTERN,461.95,456.05,470.8,4.8,above VWAP; +4.0% from open; opening-range breakout; short-term up; volume 2.8x normal; already extended; +0.9% last 30 min; +0.7% in 15 min on 6.0x volume; DOUBLE BOTTOM: broke above the middle peak 459.95 after two lows near 454.25
 2026-12-03,13:20:49,DEEPAKNTR,CONFIRMED,1596.4,1589.75,1606.35,7.7,above VWAP; +1.6% from open; opening-range breakout; fresh EMA bullish cross; volume 5.0x normal
+2026-12-03,13:32:49,UPL,CONFIRMED,565.15,559.35,573.85,5.2,above VWAP; opening-range breakout; short-term up; volume 2.3x normal; +0.5% last 30 min
