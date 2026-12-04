@@ -916,3 +916,13 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-03,14:42:49,PIRAMALFIN,CONFIRMED,1880.1,1867.9,1898.35,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 2.0x normal
 2026-12-03,14:42:49,PFOCUS,EARLY,240.45,237.95,244.2,3.2,above VWAP; +3.2% from open; opening-range breakout; fresh EMA bullish cross; already extended; +0.8% in 15 min on 4.7x volume
 2026-12-03,14:44:49,NH,PATTERN,2049.2,2038.25,2065.6,4.3,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 3.1x normal; already extended; BASE BREAKOUT: broke above 2048.50 after a tight base 2039.20-2048.50
+2026-12-04,10:22:49,RBLBANK,CONFIRMED,399.7,394.0,408.2,8.8,above VWAP; +2.5% from open; opening-range breakout; fresh EMA bullish cross; volume 2.6x normal; +3.4% last 30 min
+2026-12-04,10:22:49,UNIONBANK,CONFIRMED,209.9,207.4,213.65,8.7,above VWAP; +1.4% from open; opening-range breakout; fresh EMA bullish cross; volume 2.9x normal; +1.8% last 30 min
+2026-12-04,10:22:49,AXISBANK,CONFIRMED,1449.0,1432.05,1474.4,7.8,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 3.7x normal; RSI 79 stretched; +2.0% last 30 min
+2026-12-04,10:22:49,BANKBARODA,CONFIRMED,281.3,277.8,286.55,7.6,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 3.2x normal; RSI 77 stretched; +2.5% last 30 min
+2026-12-04,10:22:49,INDIANB,CONFIRMED,920.85,911.55,934.75,7.3,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 1.8x normal; +1.9% last 30 min
+2026-12-04,10:22:49,J&KBANK,WATCH,148.5,146.55,151.4,7.0,above VWAP; +1.7% from open; opening-range breakout; fresh EMA bullish cross; +2.8% last 30 min
+2026-12-04,10:22:49,CENTRALBK,WATCH,32.85,32.55,33.35,6.8,above VWAP; +2.0% from open; opening-range breakout; fresh EMA bullish cross; +1.8% last 30 min
+2026-12-04,10:22:49,MFSL,WATCH,1382.6,1368.95,1403.05,6.6,above VWAP; +1.4% from open; opening-range breakout; fresh EMA bullish cross; +1.6% last 30 min
+2026-12-04,10:22:49,NETWEB,CONFIRMED,4490.0,4427.3,4584.05,6.6,above VWAP; +1.1% from open; opening-range breakout; fresh EMA bullish cross; volume 1.7x normal
+2026-12-04,10:22:49,CANBK,CONFIRMED,128.9,127.5,131.1,6.4,above VWAP; opening-range breakout; fresh EMA bullish cross; volume 2.0x normal; +0.9% last 30 min
