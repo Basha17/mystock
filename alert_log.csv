@@ -991,3 +991,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,13:51:50,PETRONET,CONFIRMED,338.75,336.9,341.55,5.9,above VWAP; +1.7% from open; opening-range breakout; short-term up; volume 1.6x normal; +0.6% last 30 min
 2026-12-04,14:08:49,GABRIEL,EARLY,1444.7,1434.5,1459.95,2.6,above VWAP; +1.4% from open; opening-range breakout; short-term up; RSI 83 stretched; already extended; +1.1% last 30 min; +0.7% in 15 min on 2.4x volume
 2026-12-04,14:30:49,BANKBARODA,PATTERN,286.3,283.65,290.25,4.1,above VWAP; +3.6% from open; opening-range breakout; short-term up; volume 2.7x normal; already extended; DOUBLE BOTTOM: broke above the middle peak 286.20 after two lows near 283.65
+2026-12-04,14:32:50,SUMICHEM,PATTERN,357.6,352.95,364.6,4.3,above VWAP; +3.7% from open; opening-range breakout; short-term up; volume 1.7x normal; already extended; +0.9% last 30 min; +1.2% in 15 min on 3.3x volume; BASE BREAKOUT: broke above 356.50 after a tight base 353.20-356.50
