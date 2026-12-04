@@ -944,3 +944,8 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,10:28:48,AJANTPHARM,CONFIRMED,3386.0,3364.95,3417.55,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.7x normal
 2026-12-04,10:28:48,ICICIBANK,CONFIRMED,1656.9,1642.85,1677.95,5.2,above VWAP; opening-range breakout; short-term up; volume 1.6x normal; +0.9% last 30 min
 2026-12-04,10:33:49,SAMMAANCAP,WATCH,122.1,120.5,124.55,5.1,above VWAP; +1.6% from open; short-term up; volume 1.9x normal; +1.2% last 30 min
+2026-12-04,10:38:49,FEDERALBNK,CONFIRMED,354.05,349.45,360.95,7.5,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 1.9x normal; +2.6% last 30 min
+2026-12-04,10:38:49,KOTAKBANK,CONFIRMED,531.5,525.65,540.3,7.0,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.9x normal; +1.1% last 30 min
+2026-12-04,10:38:49,HCLTECH,CONFIRMED,1430.8,1415.5,1453.75,6.8,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 4.9x normal
+2026-12-04,10:38:49,TDPOWERSYS,WATCH,676.8,668.55,689.2,5.8,above VWAP; +2.7% from open; opening-range breakout; fresh EMA bullish cross; +0.8% last 30 min
+2026-12-04,10:38:49,SAMMAANCAP,EARLY,124.25,122.35,127.1,5.6,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 2.3x normal; already extended; +2.2% last 30 min; +2.2% in 15 min on 4.0x volume
