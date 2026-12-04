@@ -949,3 +949,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,10:38:49,HCLTECH,CONFIRMED,1430.8,1415.5,1453.75,6.8,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 4.9x normal
 2026-12-04,10:38:49,TDPOWERSYS,WATCH,676.8,668.55,689.2,5.8,above VWAP; +2.7% from open; opening-range breakout; fresh EMA bullish cross; +0.8% last 30 min
 2026-12-04,10:38:49,SAMMAANCAP,EARLY,124.25,122.35,127.1,5.6,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 2.3x normal; already extended; +2.2% last 30 min; +2.2% in 15 min on 4.0x volume
+2026-12-04,10:43:48,CCL,EARLY,983.85,972.15,1001.4,4.3,above VWAP; +2.3% from open; short-term up; +1.6% last 30 min; +1.4% in 15 min on 2.5x volume
