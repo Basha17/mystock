@@ -958,3 +958,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,10:53:49,CUPID,WATCH,438.2,434.5,443.75,5.1,above VWAP; +2.5% from open; opening-range breakout; short-term up; +1.1% last 30 min
 2026-12-04,10:58:49,FLUOROCHEM,CONFIRMED,5100.0,5051.4,5172.85,6.6,above VWAP; +2.2% from open; opening-range breakout; short-term up; volume 7.5x normal
 2026-12-04,11:03:48,FLUOROCHEM,CONFIRMED,5136.2,5083.4,5215.4,7.2,above VWAP; +2.9% from open; opening-range breakout; short-term up; volume 7.6x normal; +0.7% last 30 min
+2026-12-04,11:08:48,PRESTIGE,CONFIRMED,1784.1,1760.85,1819.0,5.8,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.8x normal; +0.4% last 30 min
