@@ -982,3 +982,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,12:44:50,VIJAYA,CONFIRMED,1620.9,1612.8,1633.05,6.1,above VWAP; opening-range breakout; fresh EMA bullish cross; volume 1.6x normal; +0.8% last 30 min
 2026-12-04,12:44:50,ECLERX,EARLY,1573.0,1558.5,1594.7,4.7,above VWAP; +3.6% from open; opening-range breakout; short-term up; volume 2.8x normal; already extended; +0.8% last 30 min; +0.7% in 15 min on 9.5x volume
 2026-12-04,12:46:50,SUMICHEM,CONFIRMED,352.15,349.4,356.3,5.6,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.7x normal
+2026-12-04,13:08:49,ASAHIINDIA,PATTERN,1168.5,1160.05,1181.2,1.7,above VWAP; short-term up; DOUBLE BOTTOM: broke above the middle peak 1167.60 after two lows near 1155.00
