@@ -940,3 +940,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,10:26:48,FEDERALBNK,WATCH,353.35,348.9,360.05,5.6,above VWAP; +1.7% from open; opening-range breakout; short-term up; +1.4% last 30 min
 2026-12-04,10:26:48,HINDUNILVR,WATCH,2196.4,2176.55,2226.2,5.5,above VWAP; +1.6% from open; short-term up; volume 6.1x normal; +0.5% last 30 min
 2026-12-04,10:26:48,JKCEMENT,WATCH,5375.0,5327.4,5446.45,5.2,above VWAP; fresh EMA bullish cross; volume 2.6x normal; +0.9% last 30 min
+2026-12-04,10:28:48,CENTRALBK,WATCH,32.9,32.6,33.4,7.0,above VWAP; +2.1% from open; opening-range breakout; fresh EMA bullish cross; +2.0% last 30 min
+2026-12-04,10:28:48,AJANTPHARM,CONFIRMED,3386.0,3364.95,3417.55,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.7x normal
+2026-12-04,10:28:48,ICICIBANK,CONFIRMED,1656.9,1642.85,1677.95,5.2,above VWAP; opening-range breakout; short-term up; volume 1.6x normal; +0.9% last 30 min
