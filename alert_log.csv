@@ -961,3 +961,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,11:08:48,PRESTIGE,CONFIRMED,1784.1,1760.85,1819.0,5.8,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.8x normal; +0.4% last 30 min
 2026-12-04,11:13:48,GROWW,CONFIRMED,232.25,230.7,234.6,5.6,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 1.6x normal; +0.3% last 30 min
 2026-12-04,11:13:48,GESHIP,PATTERN,1693.0,1680.15,1712.25,2.5,above VWAP; +3.3% from open; opening-range breakout; short-term up; already extended; +0.5% last 30 min; ASC TRIANGLE: broke above flat resistance 1688.40 on higher lows 1672.20 to 1681.20
+2026-12-04,11:18:49,HINDUNILVR,CONFIRMED,2217.2,2198.8,2244.85,7.3,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 4.1x normal; +0.8% last 30 min
+2026-12-04,11:18:49,BANKBARODA,EARLY,284.7,281.45,289.55,4.3,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 3.5x normal; RSI 78 stretched; already extended; +0.6% last 30 min; +0.6% in 15 min on 1.8x volume
