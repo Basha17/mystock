@@ -950,3 +950,8 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-04,10:38:49,TDPOWERSYS,WATCH,676.8,668.55,689.2,5.8,above VWAP; +2.7% from open; opening-range breakout; fresh EMA bullish cross; +0.8% last 30 min
 2026-12-04,10:38:49,SAMMAANCAP,EARLY,124.25,122.35,127.1,5.6,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 2.3x normal; already extended; +2.2% last 30 min; +2.2% in 15 min on 4.0x volume
 2026-12-04,10:43:48,CCL,EARLY,983.85,972.15,1001.4,4.3,above VWAP; +2.3% from open; short-term up; +1.6% last 30 min; +1.4% in 15 min on 2.5x volume
+2026-12-04,10:48:48,MAHABANK,CONFIRMED,98.9,97.75,100.6,5.9,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.7x normal; +0.6% last 30 min
+2026-12-04,10:48:48,ACUTAAS,CONFIRMED,4234.6,4184.05,4310.45,5.2,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-12-04,10:48:48,PNB,EARLY,150.5,148.6,153.4,4.6,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 1.8x normal; RSI 80 stretched; already extended; +1.6% last 30 min; +1.0% in 15 min on 2.3x volume
+2026-12-04,10:48:48,CENTRALBK,EARLY,33.25,32.9,33.8,3.2,above VWAP; +3.1% from open; opening-range breakout; short-term up; RSI 79 stretched; already extended; +1.6% last 30 min; +1.0% in 15 min on 3.8x volume
+2026-12-04,10:48:48,AXISBANK,EARLY,1459.8,1442.75,1485.35,4.8,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 3.9x normal; RSI 81 stretched; already extended; +0.8% last 30 min; +0.9% in 15 min on 6.1x volume
