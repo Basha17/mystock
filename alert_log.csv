@@ -1015,3 +1015,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-15,12:38:23,CHOICEIN,PATTERN,781.9,776.8,789.55,3.9,above VWAP; short-term up; volume 3.2x normal; +0.3% last 30 min; BASE BREAKOUT: broke above 780.00 after a tight base 776.50-780.00
 2026-12-15,12:43:22,BLUESTARCO,CONFIRMED,1780.8,1765.55,1803.65,6.8,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 2.7x normal; +1.0% last 30 min
 2026-12-15,12:43:22,ASTERDM,PATTERN,854.6,848.95,863.05,4.3,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 2.4x normal; already extended; +0.6% last 30 min; ASC TRIANGLE: broke above flat resistance 852.00 on higher lows 846.95 to 849.30
+2026-12-15,12:48:23,BLUESTARCO,CONFIRMED,1780.6,1764.95,1804.1,7.0,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 2.8x normal; +1.1% last 30 min
+2026-12-15,12:48:23,BEML,CONFIRMED,2348.3,2323.15,2386.05,5.3,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.6x normal
+2026-12-15,12:48:23,HINDPETRO,CONFIRMED,397.35,395.35,400.35,5.2,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 1.8x normal
