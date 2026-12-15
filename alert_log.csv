@@ -1023,3 +1023,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-15,12:58:22,INOXINDIA,PATTERN,2395.4,2374.25,2427.1,2.6,above VWAP; +3.2% from open; opening-range breakout; short-term up; already extended; +0.6% last 30 min; BASE BREAKOUT: broke above 2386.00 after a tight base 2375.50-2386.00
 2026-12-15,12:58:22,POLYMED,EARLY,1653.4,1640.0,1673.45,3.5,above VWAP; +2.6% from open; opening-range breakout; short-term up; RSI 82 stretched; already extended; +2.4% last 30 min; +1.1% in 15 min on 5.4x volume
 2026-12-15,13:03:23,BHARATFORG,CONFIRMED,1971.6,1956.15,1994.75,5.2,above VWAP; opening-range breakout; short-term up; volume 2.1x normal; +0.7% last 30 min
+2026-12-15,13:08:22,NEULANDLAB,CONFIRMED,23380.0,23228.2,23607.65,6.0,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.6x normal; +0.7% last 30 min
