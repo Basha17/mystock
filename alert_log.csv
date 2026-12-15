@@ -1019,3 +1019,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-15,12:48:23,BEML,CONFIRMED,2348.3,2323.15,2386.05,5.3,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.6x normal
 2026-12-15,12:48:23,HINDPETRO,CONFIRMED,397.35,395.35,400.35,5.2,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 1.8x normal
 2026-12-15,12:53:22,CHOICEIN,CONFIRMED,783.45,780.35,788.1,5.6,above VWAP; opening-range breakout; short-term up; volume 3.2x normal; +0.5% last 30 min
+2026-12-15,12:58:22,UNOMINDA,PATTERN,1456.9,1447.5,1471.0,3.9,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 1.6x normal; already extended; +0.6% last 30 min; ASC TRIANGLE: broke above flat resistance 1453.90 on higher lows 1442.60 to 1448.40
+2026-12-15,12:58:22,INOXINDIA,PATTERN,2395.4,2374.25,2427.1,2.6,above VWAP; +3.2% from open; opening-range breakout; short-term up; already extended; +0.6% last 30 min; BASE BREAKOUT: broke above 2386.00 after a tight base 2375.50-2386.00
+2026-12-15,12:58:22,POLYMED,EARLY,1653.4,1640.0,1673.45,3.5,above VWAP; +2.6% from open; opening-range breakout; short-term up; RSI 82 stretched; already extended; +2.4% last 30 min; +1.1% in 15 min on 5.4x volume
