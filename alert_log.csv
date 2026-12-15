@@ -1027,3 +1027,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-15,13:13:23,COROMANDEL,CONFIRMED,2085.7,2065.15,2116.55,6.3,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 4.0x normal
 2026-12-15,13:13:23,BELRISE,WATCH,241.35,239.6,243.95,5.3,above VWAP; +1.8% from open; opening-range breakout; short-term up; +1.1% last 30 min
 2026-12-15,13:28:23,PGEL,EARLY,567.25,559.55,578.75,4.5,above VWAP; +3.1% from open; opening-range breakout; short-term up; volume 3.6x normal; already extended; +0.7% in 15 min on 3.2x volume
+2026-12-15,13:30:22,GRANULES,CONFIRMED,861.0,853.95,871.55,7.1,above VWAP; +2.3% from open; opening-range breakout; short-term up; volume 5.4x normal; +0.6% last 30 min
+2026-12-15,13:30:22,LT,CONFIRMED,4243.5,4223.95,4272.8,5.0,above VWAP; opening-range breakout; short-term up; volume 2.2x normal; +0.4% last 30 min
+2026-12-15,13:30:22,UBL,CONFIRMED,1315.5,1310.85,1322.45,5.0,above VWAP; opening-range breakout; short-term up; volume 2.0x normal; +0.5% last 30 min
