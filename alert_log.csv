@@ -1041,3 +1041,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-15,14:16:22,EICHERMOT,PATTERN,8512.5,8467.25,8580.4,3.8,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 1.8x normal; already extended; +0.5% last 30 min; BASE BREAKOUT: broke above 8499.00 after a tight base 8470.00-8499.00
 2026-12-15,14:18:22,DELHIVERY,EARLY,479.85,476.9,484.3,2.7,above VWAP; +2.1% from open; opening-range breakout; short-term up; RSI 81 stretched; already extended; +1.0% last 30 min; +1.0% in 15 min on 3.0x volume
 2026-12-15,14:35:22,HUDCO,EARLY,156.0,155.0,157.55,4.6,above VWAP; +3.3% from open; opening-range breakout; short-term up; volume 1.5x normal; RSI 87 stretched; already extended; +1.9% last 30 min; +1.7% in 15 min on 14.6x volume
+2026-12-16,09:45:58,JSWSTEEL,WATCH,1324.3,1314.4,1339.1,5.4,above VWAP; +2.0% from open; short-term up; volume 2.6x normal; +1.1% last 30 min
