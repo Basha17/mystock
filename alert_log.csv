@@ -1063,3 +1063,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,10:20:58,PVRINOX,CONFIRMED,1707.2,1690.4,1732.35,6.7,above VWAP; +2.2% from open; opening-range breakout; short-term up; volume 3.8x normal
 2026-12-16,10:20:58,MUTHOOTFIN,CONFIRMED,2535.7,2510.75,2573.15,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.5x normal
 2026-12-16,10:20:58,BIOCON,WATCH,425.35,420.9,432.0,5.0,above VWAP; +1.2% from open; opening-range breakout; short-term up; +1.0% last 30 min
+2026-12-16,10:30:58,SIEMENS,WATCH,3776.0,3731.75,3842.4,5.5,above VWAP; +1.7% from open; short-term up; volume 7.2x normal; +0.5% last 30 min
+2026-12-16,10:30:58,MAXHEALTH,WATCH,1121.8,1109.85,1139.7,5.1,above VWAP; +2.3% from open; opening-range breakout; short-term up; +0.9% last 30 min
+2026-12-16,10:30:58,LTF,EARLY,265.0,262.15,269.3,4.2,above VWAP; +1.9% from open; opening-range breakout; short-term down; volume 3.0x normal; +1.2% last 30 min; +0.7% in 15 min on 8.3x volume
