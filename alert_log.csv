@@ -1084,3 +1084,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,11:43:58,MSUMI,PATTERN,42.85,42.25,43.7,4.4,above VWAP; fresh EMA bullish cross; +1.9% last 30 min; DOUBLE BOTTOM: broke above the middle peak 42.59 after two lows near 42.02
 2026-12-16,11:45:59,JSWINFRA,WATCH,329.3,327.05,332.7,5.0,above VWAP; +2.3% from open; opening-range breakout; short-term up; +1.0% last 30 min
 2026-12-16,11:47:59,CHOICEIN,CONFIRMED,792.95,785.8,803.65,6.5,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 3.9x normal
+2026-12-16,11:54:59,BHARTIHEXA,CONFIRMED,1512.2,1500.75,1529.35,6.0,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.6x normal; RSI 76 stretched; +1.2% last 30 min
+2026-12-16,11:54:59,TIMKEN,PATTERN,3083.8,3055.45,3126.35,6.3,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 2.3x normal; +0.6% last 30 min; fading from its 30-min high; DOUBLE BOTTOM: broke above the middle peak 3082.60 after two lows near 3057.10
