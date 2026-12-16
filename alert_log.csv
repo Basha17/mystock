@@ -1059,3 +1059,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,10:05:59,NESTLEIND,CONFIRMED,1298.4,1289.3,1312.05,6.5,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 3.4x normal
 2026-12-16,10:05:59,BHEL,WATCH,444.3,439.95,450.85,5.3,above VWAP; +2.6% from open; short-term up; volume 5.3x normal
 2026-12-16,10:10:58,TORNTPHARM,CONFIRMED,5212.0,5175.2,5267.15,6.5,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 2.6x normal; RSI 79 stretched; +1.2% last 30 min
+2026-12-16,10:15:58,TORNTPHARM,EARLY,5235.5,5197.1,5293.1,5.2,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 3.1x normal; RSI 82 stretched; already extended; +1.7% last 30 min; +0.7% in 15 min on 5.6x volume
