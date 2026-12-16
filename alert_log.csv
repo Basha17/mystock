@@ -1081,3 +1081,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,11:34:58,GODREJCP,CONFIRMED,905.45,898.25,916.3,5.6,above VWAP; opening-range breakout; short-term up; volume 2.1x normal; +1.0% last 30 min
 2026-12-16,11:34:58,AUBANK,CONFIRMED,959.8,954.85,967.2,5.5,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.9x normal
 2026-12-16,11:36:58,RUBICON,EARLY,2150.0,2126.6,2185.1,5.3,above VWAP; +3.4% from open; opening-range breakout; short-term up; volume 4.7x normal; already extended; +0.8% last 30 min; +0.8% in 15 min on 7.7x volume
+2026-12-16,11:43:58,MSUMI,PATTERN,42.85,42.25,43.7,4.4,above VWAP; fresh EMA bullish cross; +1.9% last 30 min; DOUBLE BOTTOM: broke above the middle peak 42.59 after two lows near 42.02
