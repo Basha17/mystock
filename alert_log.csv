@@ -1050,3 +1050,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,09:56:58,ASTERDM,CONFIRMED,870.1,864.1,879.05,5.7,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.5% last 30 min
 2026-12-16,09:56:58,BLS,WATCH,238.6,235.45,243.3,5.5,above VWAP; +1.6% from open; opening-range breakout; short-term down; volume 1.9x normal; +1.0% last 30 min
 2026-12-16,09:56:58,KOTAKBANK,EARLY,518.35,515.15,523.15,3.3,above VWAP; short-term up; volume 2.0x normal; +0.8% in 15 min on 3.0x volume
+2026-12-16,09:58:58,GLENMARK,CONFIRMED,3120.4,3083.8,3175.3,6.2,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 2.8x normal
+2026-12-16,09:58:58,FORCEMOT,WATCH,26050.0,25806.85,26414.75,5.1,above VWAP; +1.7% from open; opening-range breakout; short-term up; RSI 78 stretched; +1.6% last 30 min
+2026-12-16,09:58:58,CONCOR,EARLY,408.25,404.9,413.3,5.7,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 5.4x normal; RSI 81 stretched; already extended; +1.7% last 30 min; +1.0% in 15 min on 8.1x volume
