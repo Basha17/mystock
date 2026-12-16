@@ -1066,3 +1066,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,10:30:58,SIEMENS,WATCH,3776.0,3731.75,3842.4,5.5,above VWAP; +1.7% from open; short-term up; volume 7.2x normal; +0.5% last 30 min
 2026-12-16,10:30:58,MAXHEALTH,WATCH,1121.8,1109.85,1139.7,5.1,above VWAP; +2.3% from open; opening-range breakout; short-term up; +0.9% last 30 min
 2026-12-16,10:30:58,LTF,EARLY,265.0,262.15,269.3,4.2,above VWAP; +1.9% from open; opening-range breakout; short-term down; volume 3.0x normal; +1.2% last 30 min; +0.7% in 15 min on 8.3x volume
+2026-12-16,10:32:58,FORTIS,CONFIRMED,892.05,885.8,901.4,6.6,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 2.0x normal; +1.1% last 30 min
+2026-12-16,10:32:58,KOTAKBANK,CONFIRMED,522.4,519.15,527.25,5.1,above VWAP; opening-range breakout; short-term up; volume 2.0x normal; +0.6% last 30 min
+2026-12-16,10:32:58,LUPIN,CONFIRMED,2115.0,2103.65,2132.05,5.0,above VWAP; opening-range breakout; short-term up; volume 1.9x normal; +0.5% last 30 min
