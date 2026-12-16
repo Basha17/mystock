@@ -1060,3 +1060,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,10:05:59,BHEL,WATCH,444.3,439.95,450.85,5.3,above VWAP; +2.6% from open; short-term up; volume 5.3x normal
 2026-12-16,10:10:58,TORNTPHARM,CONFIRMED,5212.0,5175.2,5267.15,6.5,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 2.6x normal; RSI 79 stretched; +1.2% last 30 min
 2026-12-16,10:15:58,TORNTPHARM,EARLY,5235.5,5197.1,5293.1,5.2,above VWAP; +2.1% from open; opening-range breakout; short-term up; volume 3.1x normal; RSI 82 stretched; already extended; +1.7% last 30 min; +0.7% in 15 min on 5.6x volume
+2026-12-16,10:20:58,PVRINOX,CONFIRMED,1707.2,1690.4,1732.35,6.7,above VWAP; +2.2% from open; opening-range breakout; short-term up; volume 3.8x normal
+2026-12-16,10:20:58,MUTHOOTFIN,CONFIRMED,2535.7,2510.75,2573.15,5.3,above VWAP; +1.4% from open; opening-range breakout; short-term up; volume 1.5x normal
+2026-12-16,10:20:58,BIOCON,WATCH,425.35,420.9,432.0,5.0,above VWAP; +1.2% from open; opening-range breakout; short-term up; +1.0% last 30 min
