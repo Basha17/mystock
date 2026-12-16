@@ -1073,3 +1073,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,10:39:58,MAXHEALTH,EARLY,1129.0,1116.25,1148.15,3.8,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 1.6x normal; RSI 76 stretched; already extended; +1.0% last 30 min; +1.0% in 15 min on 5.8x volume
 2026-12-16,10:56:58,EXIDEIND,WATCH,400.4,397.0,405.5,5.1,above VWAP; +1.7% from open; opening-range breakout; short-term up; +1.1% last 30 min
 2026-12-16,10:58:58,USHAMART,CONFIRMED,440.8,436.8,446.85,5.8,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.4x normal
+2026-12-16,11:00:58,RUBICON,WATCH,2128.6,2101.9,2168.65,5.6,above VWAP; +2.3% from open; short-term up; volume 4.7x normal; +0.6% last 30 min
