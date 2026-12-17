@@ -1142,3 +1142,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,11:46:45,ZENSARTECH,WATCH,563.3,558.9,569.95,5.2,above VWAP; +2.9% from open; opening-range breakout; short-term up; +1.2% last 30 min
 2026-12-17,11:46:45,AEGISLOG,PATTERN,1385.9,1363.2,1419.95,1.9,above VWAP; +3.0% from open; opening-range breakout; short-term up; already extended; DOUBLE BOTTOM: broke above the middle peak 1384.10 after two lows near 1359.30
 2026-12-17,11:46:45,ZYDUSLIFE,EARLY,1300.8,1285.75,1323.4,5.0,above VWAP; +3.2% from open; opening-range breakout; short-term up; volume 2.5x normal; RSI 80 stretched; already extended; +1.7% last 30 min; +0.6% in 15 min on 4.9x volume
+2026-12-17,11:48:44,IRCON,CONFIRMED,104.9,103.7,106.75,6.5,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 4.3x normal
+2026-12-17,11:48:44,DEEPAKNTR,CONFIRMED,1644.0,1635.0,1657.5,5.0,above VWAP; opening-range breakout; short-term up; volume 2.2x normal; +0.4% last 30 min
