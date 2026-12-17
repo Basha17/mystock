@@ -1089,3 +1089,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-16,12:01:58,TIMKEN,CONFIRMED,3084.4,3064.95,3113.55,6.0,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 2.2x normal; +0.4% last 30 min
 2026-12-16,12:08:58,HONASA,CONFIRMED,540.55,537.85,544.6,5.4,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 2.0x normal; RSI 76 stretched; +0.4% last 30 min
 2026-12-17,09:57:45,TIINDIA,EARLY,2119.1,2095.1,2155.05,4.5,above VWAP; short-term up; volume 3.0x normal; +1.0% last 30 min; +0.8% in 15 min on 3.0x volume
+2026-12-17,09:59:45,GRAPHITE,WATCH,797.3,785.7,814.7,5.6,above VWAP; +1.7% from open; short-term up; volume 3.8x normal; +0.7% last 30 min
+2026-12-17,09:59:45,BHARTIHEXA,EARLY,1513.8,1502.7,1530.45,2.8,above VWAP; opening-range breakout; short-term down; +0.5% last 30 min; +0.7% in 15 min on 1.7x volume
