@@ -1191,3 +1191,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,14:28:44,KIMS,PATTERN,754.0,747.5,763.75,4.4,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 2.7x normal; already extended; +0.5% last 30 min; DOUBLE BOTTOM: broke above the middle peak 751.65 after two lows near 744.80
 2026-12-17,14:28:44,KARURVYSYA,PATTERN,327.95,326.75,329.75,2.3,above VWAP; +1.9% from open; opening-range breakout; short-term up; already extended; BASE BREAKOUT: broke above 327.55 after a tight base 326.85-327.55
 2026-12-17,14:30:44,CRISIL,WATCH,4020.5,4005.4,4043.2,5.2,above VWAP; +3.0% from open; opening-range breakout; fresh EMA bullish cross
+2026-12-17,14:37:45,HBLENGINE,CONFIRMED,734.7,729.2,742.95,5.7,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.6x normal; +0.4% last 30 min
+2026-12-17,14:37:45,GODFRYPHLP,PATTERN,1690.0,1670.95,1718.55,3.0,above VWAP; +1.5% from open; opening-range breakout; short-term up; already extended; +0.8% last 30 min; DOUBLE BOTTOM: broke above the middle peak 1687.00 after two lows near 1669.00
