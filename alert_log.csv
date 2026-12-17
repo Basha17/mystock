@@ -1153,3 +1153,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,12:07:45,IRCON,CONFIRMED,105.5,104.35,107.2,7.4,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 4.4x normal; +0.9% last 30 min
 2026-12-17,12:07:45,INOXWIND,CONFIRMED,50.0,49.35,51.0,6.0,above VWAP; +1.7% from open; opening-range breakout; short-term up; volume 2.6x normal
 2026-12-17,12:07:45,PAGEIND,PATTERN,30695.0,30559.15,30898.75,3.9,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 2.2x normal; already extended; +0.3% last 30 min; BASE BREAKOUT: broke above 30640.00 after a tight base 30570.00-30640.00
+2026-12-17,12:09:44,COHANCE,PATTERN,561.9,556.1,570.6,5.5,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 1.8x normal; RSI 77 stretched; +0.7% last 30 min; fading from its 30-min high; ASC TRIANGLE: broke above flat resistance 559.00 on higher lows 553.50 to 556.50
