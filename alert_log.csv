@@ -1120,3 +1120,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,10:29:44,TATAELXSI,EARLY,3739.0,3699.55,3798.15,4.3,above VWAP; +3.0% from open; opening-range breakout; short-term up; volume 2.3x normal; already extended; +0.6% last 30 min; +0.6% in 15 min on 1.7x volume
 2026-12-17,10:31:45,FIVESTAR,WATCH,364.0,359.85,370.25,5.9,above VWAP; +1.1% from open; opening-range breakout; fresh EMA bullish cross; +0.9% last 30 min
 2026-12-17,10:31:45,WIPRO,WATCH,189.25,187.9,191.25,5.4,above VWAP; +1.9% from open; opening-range breakout; fresh EMA bullish cross; +0.4% last 30 min
+2026-12-17,10:33:45,LAURUSLABS,CONFIRMED,2728.8,2695.3,2779.05,6.6,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.0x normal; +1.1% last 30 min
