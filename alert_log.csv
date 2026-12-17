@@ -1183,3 +1183,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,14:07:44,IRFC,CONFIRMED,77.8,77.1,78.9,5.7,above VWAP; +1.8% from open; opening-range breakout; short-term up; volume 1.7x normal; +0.4% last 30 min
 2026-12-17,14:07:44,CPPLUS,EARLY,4470.0,4433.25,4525.15,4.3,above VWAP; +2.8% from open; opening-range breakout; short-term up; volume 1.7x normal; already extended; +0.9% last 30 min; +1.0% in 15 min on 7.2x volume
 2026-12-17,14:07:44,AARTIIND,EARLY,450.35,446.4,456.25,4.5,above VWAP; +2.6% from open; opening-range breakout; short-term up; volume 1.5x normal; RSI 77 stretched; already extended; +1.7% last 30 min; +0.8% in 15 min on 3.8x volume
+2026-12-17,14:09:45,BLUESTARCO,WATCH,1760.3,1750.8,1774.55,5.4,above VWAP; +2.5% from open; opening-range breakout; fresh EMA bullish cross
