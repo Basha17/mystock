@@ -1159,3 +1159,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,12:28:44,ATHERENERG,EARLY,2132.5,2110.0,2166.25,4.5,above VWAP; +3.5% from open; opening-range breakout; short-term up; volume 2.6x normal; already extended; +0.7% last 30 min; +0.9% in 15 min on 4.4x volume
 2026-12-17,12:30:45,LEMONTREE,CONFIRMED,123.6,123.05,124.5,5.6,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 2.1x normal
 2026-12-17,12:30:45,POONAWALLA,CONFIRMED,534.05,530.7,539.05,5.5,above VWAP; +1.7% from open; opening-range breakout; short-term up; volume 1.5x normal
+2026-12-17,12:32:44,RVNL,CONFIRMED,183.8,182.1,186.35,6.2,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 1.9x normal; +0.7% last 30 min
+2026-12-17,12:32:44,SBILIFE,CONFIRMED,1838.4,1826.85,1855.75,5.8,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 2.0x normal; +0.3% last 30 min
+2026-12-17,12:32:44,IRCON,PATTERN,106.7,104.7,109.65,5.7,above VWAP; +3.6% from open; opening-range breakout; short-term up; volume 4.9x normal; already extended; +1.2% last 30 min; BASE BREAKOUT: broke above 105.60 after a tight base 104.82-105.60
