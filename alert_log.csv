@@ -1175,3 +1175,5 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,13:46:44,GMDCLTD,CONFIRMED,429.35,426.7,433.35,5.5,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 1.5x normal
 2026-12-17,13:46:44,CPPLUS,CONFIRMED,4433.6,4399.45,4484.85,5.4,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 1.5x normal
 2026-12-17,13:46:44,CAPLIPOINT,CONFIRMED,2072.7,2055.55,2098.45,5.3,above VWAP; +1.2% from open; opening-range breakout; short-term up; volume 1.7x normal
+2026-12-17,13:48:45,PVRINOX,CONFIRMED,1745.4,1732.3,1765.05,5.8,above VWAP; +1.1% from open; opening-range breakout; short-term up; volume 1.8x normal; +0.5% last 30 min
+2026-12-17,13:48:45,AARTIIND,WATCH,444.1,441.0,448.75,5.0,above VWAP; +1.2% from open; opening-range breakout; short-term up; +0.8% last 30 min
