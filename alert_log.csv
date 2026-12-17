@@ -1121,3 +1121,6 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,10:31:45,FIVESTAR,WATCH,364.0,359.85,370.25,5.9,above VWAP; +1.1% from open; opening-range breakout; fresh EMA bullish cross; +0.9% last 30 min
 2026-12-17,10:31:45,WIPRO,WATCH,189.25,187.9,191.25,5.4,above VWAP; +1.9% from open; opening-range breakout; fresh EMA bullish cross; +0.4% last 30 min
 2026-12-17,10:33:45,LAURUSLABS,CONFIRMED,2728.8,2695.3,2779.05,6.6,above VWAP; +2.4% from open; opening-range breakout; short-term up; volume 2.0x normal; +1.1% last 30 min
+2026-12-17,10:38:44,NUVAMA,CONFIRMED,1772.1,1755.75,1796.65,6.9,above VWAP; opening-range breakout; fresh EMA bullish cross; volume 2.4x normal; +1.2% last 30 min
+2026-12-17,10:38:44,KPIL,CONFIRMED,1315.2,1304.95,1330.6,5.9,above VWAP; +2.7% from open; opening-range breakout; short-term up; volume 1.5x normal; +0.6% last 30 min
+2026-12-17,10:38:44,CLEAN,EARLY,638.35,631.25,649.0,6.6,above VWAP; +2.0% from open; opening-range breakout; fresh EMA bullish cross; volume 3.1x normal; RSI 78 stretched; already extended; +2.5% last 30 min; +2.0% in 15 min on 5.0x volume
