@@ -1146,3 +1146,7 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,11:48:44,DEEPAKNTR,CONFIRMED,1644.0,1635.0,1657.5,5.0,above VWAP; opening-range breakout; short-term up; volume 2.2x normal; +0.4% last 30 min
 2026-12-17,11:50:45,APLAPOLLO,PATTERN,1651.6,1634.9,1676.65,5.4,above VWAP; +3.9% from open; opening-range breakout; short-term up; volume 4.8x normal; already extended; +0.9% last 30 min; ASC TRIANGLE: broke above flat resistance 1649.80 on higher lows 1628.00 to 1636.40
 2026-12-17,11:52:44,CROMPTON,CONFIRMED,208.8,205.0,214.45,7.0,above VWAP; +1.6% from open; opening-range breakout; short-term up; volume 3.7x normal; +0.6% last 30 min
+2026-12-17,11:57:45,CROMPTON,CONFIRMED,209.25,205.5,214.9,7.2,above VWAP; +1.9% from open; opening-range breakout; short-term up; volume 3.7x normal; +0.8% last 30 min
+2026-12-17,11:57:45,SYRMA,CONFIRMED,1635.9,1615.75,1666.15,5.7,above VWAP; +2.5% from open; opening-range breakout; short-term up; volume 1.7x normal; +0.3% last 30 min
+2026-12-17,11:57:45,TATACAP,EARLY,341.45,339.35,344.6,4.4,above VWAP; +1.5% from open; opening-range breakout; short-term up; volume 3.1x normal; RSI 80 stretched; already extended; +0.9% last 30 min; +0.8% in 15 min on 7.2x volume
+2026-12-17,11:57:45,KFINTECH,EARLY,1008.85,1000.35,1021.6,2.3,above VWAP; +2.2% from open; opening-range breakout; short-term up; RSI 83 stretched; already extended; +0.8% last 30 min; +0.8% in 15 min on 1.7x volume
