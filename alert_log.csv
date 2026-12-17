@@ -1163,3 +1163,4 @@ date,time,stock,kind,entry,stop,target,quick,why
 2026-12-17,12:32:44,SBILIFE,CONFIRMED,1838.4,1826.85,1855.75,5.8,above VWAP; +2.0% from open; opening-range breakout; short-term up; volume 2.0x normal; +0.3% last 30 min
 2026-12-17,12:32:44,IRCON,PATTERN,106.7,104.7,109.65,5.7,above VWAP; +3.6% from open; opening-range breakout; short-term up; volume 4.9x normal; already extended; +1.2% last 30 min; BASE BREAKOUT: broke above 105.60 after a tight base 104.82-105.60
 2026-12-17,12:34:45,APARINDS,PATTERN,15336.0,15024.7,15802.95,5.4,above VWAP; +3.5% from open; opening-range breakout; short-term down; volume 5.8x normal; already extended; +1.9% last 30 min; +1.9% in 15 min on 6.9x volume; BASE BREAKOUT: broke above 15142.00 after a tight base 15018.00-15142.00
+2026-12-17,12:39:44,NYKAA,CONFIRMED,380.85,378.3,384.7,5.3,above VWAP; +1.0% from open; opening-range breakout; short-term up; volume 1.9x normal
